@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AllStarGuitar</string>
+    <string name="title_activity_main">AllStarGuitar</string>
+    <string name="package_name">com.allstarguitar.app</string>
+    <string name="custom_url_scheme">com.allstarguitar.app</string>
+</resources>

@@ -1,0 +1,33 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Your own data: saved library (SQLite), import queue, cached Ultimate Guitar / SongBPM pages
+apps/server/.cache/
+apps/server/data/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+.claude/settings.local.json
+
+# Editors and OS
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Duplicates made by iCloud / Finder sync conflicts (e.g. "index 2.html", "esbuild 2")
+* [0-9]
+* [0-9].*
+
+# Dev files
+Requirements.rtf
+ChordsSectionUI.png
+CHANGELOG.md
+CLAUDE.md
